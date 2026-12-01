@@ -67,7 +67,7 @@ Soy escritora y poeta publicada. Esa experiencia me permite revisar textos con a
 | **Rol** | Desarrollo de la aplicación, con gran parte del código escrito de forma propia. `[Completar: qué partes del proyecto vienen de la plantilla base]` |
 | **Tecnologías** | TypeScript, Vite, ESLint y Firebase (Firestore) para el almacenamiento y las reglas de acceso. |
 | **Estado** | Funcional. ` listado, buscador o formulario de aportes` |
-| **Enlaces** | [Repositorio](https://github.com/RoxSaucedo/Meridiano-Sur-Cultura-Argentina) · `[Completar: URL del sitio publicado, si existe]` |
+| **Enlaces** | [Repositorio](https://github.com/RoxSaucedo/Meridiano-Sur-Cultura-Argentina) · `https://roxsaucedo.github.io/Meridiano-Sur-Cultura-Argentina/` |
 
 ---
 
