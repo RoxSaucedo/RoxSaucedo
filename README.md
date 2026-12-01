@@ -51,13 +51,13 @@ Soy escritora y poeta publicada. Esa experiencia me permite revisar textos con a
 | **Tecnologías** | HTML, CSS y JavaScript, con diseño adaptable a dispositivos móviles y modo oscuro. `[Confirmar mecanismo de almacenamiento del progreso]` |
 | **Enlaces** | [Ver herramienta](https://roxsaucedo.github.io/curriculum-tracker-bibliotecologia/) |
 
-### 4. Trabajo final de investigación: *Memoria, Soberanía y Fuentes de Información*
+### 4. Trabajo final de investigación: *La biblioteca como lugar*
 
 | Campo | Detalle |
 |---|---|
-| **Descripción** | Trabajo final de la Tecnicatura (IFTS N.º 13, 2026) sobre el tratamiento bibliotecológico de fuentes orales y su acceso ciudadano. |
+| **Descripción** | Trabajo final de la Tecnicatura (IFTS N.º 13, 2026) Un estudio de la Biblioteca del Centro Cultural de la Embajada de la República del Paraguay desde la bibliotecología, la teoría del lugar antropológico y el análisis institucional.|
 | **Rol** | Autora. |
-| **Enlaces** | `[Enlace al documento o repositorio, si corresponde]` |
+| **Enlaces** | `(https://roxsaucedo.github.io/Trabajo-Final-Biblioteconomia-I/)` |
 
 ### 5. Meridiano Sur Cultura Argentina: guía editorial de cultura argentina
 
@@ -66,7 +66,7 @@ Soy escritora y poeta publicada. Esa experiencia me permite revisar textos con a
 | **Descripción** | Guía editorial sobre cultura argentina que reúne obras literarias, películas, teatro independiente y espacios históricos de Buenos Aires y del resto del país. |
 | **Rol** | Desarrollo de la aplicación, con gran parte del código escrito de forma propia. `[Completar: qué partes del proyecto vienen de la plantilla base]` |
 | **Tecnologías** | TypeScript, Vite, ESLint y Firebase (Firestore) para el almacenamiento y las reglas de acceso. |
-| **Estado** | Funcional. `[Completar: funcionalidades principales, por ejemplo listado, buscador o formulario de aportes]` |
+| **Estado** | Funcional. ` listado, buscador o formulario de aportes` |
 | **Enlaces** | [Repositorio](https://github.com/RoxSaucedo/Meridiano-Sur-Cultura-Argentina) · `[Completar: URL del sitio publicado, si existe]` |
 
 ---
@@ -99,5 +99,5 @@ Soy escritora y poeta publicada. Esa experiencia me permite revisar textos con a
 - **Correo:** [roxanan.saucedo@gmail.com](mailto:roxanan.saucedo@gmail.com)
 - **Correo institucional (revista):** [revistaifts13@gmail.com](mailto:revistaifts13@gmail.com)
 - **Ubicación:** Buenos Aires, Argentina
-- **Disponibilidad:** `[Indicar modalidad: freelance, colaboración en proyectos culturales o académicos, tiempo parcial o completo]`
-- **Idiomas:** Español `[indicar otros idiomas si corresponde]`
+- **Disponibilidad:** `freelance, colaboración en proyectos culturales o académicos, tiempo parcial`
+- **Idiomas:** Español `Ingles`
